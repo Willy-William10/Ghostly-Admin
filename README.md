@@ -1,5 +1,7 @@
-# Ghostly Admin
-
+<div align="center">
+  <img src="assets/Cyber_Ghost_Admin_with_Holographic_Terminal_1_40.webp" alt="Ghostly Admin Mascot" width="220" />
+  <h1>Ghostly Admin</h1>
+</div>
 Native WinUI 3 desktop app for the Ghostly Gallery. The app uses native WinUI controls and Windows file/folder pickers. It does not embed the localhost web publisher or require Node.js.
 
 ## Features
