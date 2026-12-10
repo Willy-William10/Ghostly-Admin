@@ -1,0 +1,8 @@
+bin/
+obj/
+AppPackages/
+*.pfx
+*.cer
+*.msix
+*.msixbundle
+*.appxupload
